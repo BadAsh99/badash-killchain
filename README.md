@@ -2,15 +2,15 @@
 
 **Phase 1: Foundation & Core Architecture**
 
-A production-grade security framework for LLM applications featuring prompt injection detection, request/response auditing, and vulnerability scanning across distributed microservices.
+A security test framework for LLM applications featuring prompt injection detection, request/response auditing, and vulnerability scanning across distributed microservices.
 
 ## 🎯 Phase 1 Scope
 
-- **FastAPI Gateway** — Central request router with prompt injection detection and audit logging
-- **3 Mock LLM Microservices** — Content moderation, finance analysis, support chatbot
-- **Scanner Module** — Detects injection patterns and generates vulnerability reports
-- **Streamlit Dashboard** — Visualizes scanning results and detected vulnerabilities
-- **Docker Compose Orchestration** — All services containerized and ready to scale
+- **FastAPI Gateway**: Central request router with prompt injection detection and audit logging
+- **3 Mock LLM Microservices**: Content moderation, finance analysis, support chatbot
+- **Scanner Module**: Detects injection patterns and generates vulnerability reports
+- **Streamlit Dashboard**: Visualizes scanning results and detected vulnerabilities
+- **Docker Compose Orchestration**: All services containerized and ready to scale
 
 ## 📦 Project Structure
 
@@ -95,18 +95,18 @@ Services:
 ## 🔒 Security Features (Phase 1)
 
 ### Gateway
-- **Prompt Injection Detection** — Pattern matching + keyword analysis
-- **Request/Response Audit Logging** — Structured JSON logs with timestamps
-- **Route Handlers** — Proxies to 3 microservices
-- **Health Check Endpoint** — `/health` for monitoring
+- **Prompt Injection Detection**: Pattern matching + keyword analysis
+- **Request/Response Audit Logging**: Structured JSON logs with timestamps
+- **Route Handlers**: Proxies to 3 microservices
+- **Health Check Endpoint**: `/health` for monitoring
 
 ### Scanner
-- **Vulnerability Detection** — Identifies common injection patterns
-- **Reports** — JSON-serializable findings with severity/confidence
+- **Vulnerability Detection**: Identifies common injection patterns
+- **Reports**: JSON-serializable findings with severity/confidence
 
 ### Dashboard
-- **Scanning Results** — List detected vulnerabilities
-- **Simple UI** — No heavy viz (Phase 2 enhancement)
+- **Scanning Results**: List detected vulnerabilities
+- **Simple UI**: No heavy viz (Phase 2 enhancement)
 
 ## 🛠️ API Examples
 
@@ -188,7 +188,7 @@ pytest
 
 All code follows:
 - ✅ Type hints (Python 3.11+)
-- ✅ Production-grade boilerplate
+- ✅ Boilerplate
 - ✅ Structured logging (JSON format for audit trails)
 - ✅ PEP 8 style guidelines
 - ✅ Docstrings on public methods
